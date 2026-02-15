@@ -1,0 +1,5 @@
+outs:
+- md5: 17c7bfa66bd7d130a2997e533e7c175f
+  size: 136252110
+  hash: md5
+  path: Exp3_VGG16.keras

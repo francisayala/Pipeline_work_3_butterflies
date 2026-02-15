@@ -1,0 +1,5 @@
+outs:
+- md5: b7ba0b890c1b5499740c6bd90a46f1b3
+  size: 165669150
+  hash: md5
+  path: train.zip

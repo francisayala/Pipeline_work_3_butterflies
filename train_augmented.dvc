@@ -1,0 +1,6 @@
+outs:
+- md5: bfc375300a05f192728a37ab42527480.dir
+  size: 4690510
+  nfiles: 493
+  hash: md5
+  path: train_augmented

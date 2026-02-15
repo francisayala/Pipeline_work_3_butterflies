@@ -1,0 +1,5 @@
+outs:
+- md5: b687798bf830ed6ef5516af2a9514799
+  size: 11701515
+  hash: md5
+  path: Exp4_MobileNet_Aug.keras

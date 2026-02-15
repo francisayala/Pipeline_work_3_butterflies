@@ -1,0 +1,5 @@
+outs:
+- md5: 0944bf34c74e5551aee2adbaa5c0291f
+  size: 11701509
+  hash: md5
+  path: Exp2_MobileNet.keras

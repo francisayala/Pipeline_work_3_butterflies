@@ -1,0 +1,5 @@
+outs:
+- md5: 6ea7b36d2564ee528a50e2dc58020dd1
+  size: 287044356
+  hash: md5
+  path: Exp1_CNN_Simple.keras

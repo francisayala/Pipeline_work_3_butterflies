@@ -1,0 +1,6 @@
+[core]
+    remote = storage_google_drive
+['remote "myremote"']
+    url = /content/drive/MyDrive/dvc_storage_mariposas
+['remote "storage_google_drive"']
+    url = gdrive://root/dvc_butterflies_data
